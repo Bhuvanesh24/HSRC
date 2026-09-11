@@ -206,8 +206,8 @@ def initialize_hirag():
         working_dir=working_dir,
         enable_llm_cache=config['hirag']['enable_llm_cache'],
         embedding_func=embedding_function,
-        best_model_func=deepseek_llm_function,  # Using Deepseek for best model
-        cheap_model_func=glm_llm_function,      # Using GLM for cheaper operations
+        best_model_func=glm_llm_function,       # Using local Ollama model for both roles (no cloud API key required)
+        cheap_model_func=glm_llm_function,
         enable_hierachical_mode=config['hirag']['enable_hierachical_mode'], 
         embedding_batch_num=config['hirag']['embedding_batch_num'],
         embedding_func_max_async=config['hirag']['embedding_func_max_async'],
